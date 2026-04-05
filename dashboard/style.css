@@ -1,29 +1,10 @@
 html, body {
-    background-color: white;
+    background-color:black;
     padding: 0;
     margin: 0;
     color: white;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    min-width: 400px;
-    min-height: 550px;
+    /* min-width: 400px;
+    min-height: 550px; */
 }
-.ls-wrapper {
-    position: absolute;
-    left: 0;
-    top: 0;
-    bottom: 0;
-    height: 100vh;
-}
-.bc-console {
-    position: absolute;
-    bottom: 0;
-    margin-left: 20%;
-    margin-right: 20%;
-    width: 60%;
-    height: 60px;
-    border-radius: 20px 20px 0 0;
-    background-color: black;
-    text-align: center;
-    align-content: center;
-    opacity: 0.5;
-}
+
