@@ -26,5 +26,6 @@ const showCard = ref(false)
     text-align: center;
     width: 40px;
     cursor: pointer;
+    z-index: 1000;
 }
 </style>

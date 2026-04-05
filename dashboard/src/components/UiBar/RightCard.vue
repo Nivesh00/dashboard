@@ -16,7 +16,7 @@ defineProps({
 
 <style scoped>
 .rc-card {
-    width: 80vw;
+    width: 60vw;
     height: 85vh;
     top: -20%;
     bottom: 0;
@@ -30,7 +30,7 @@ defineProps({
 
 }
 .rc-transition-leave-active {
-    transition: all 0.4s ease-out;
+    transition: width 0.4s ease-out;
 }
 .rc-transition-enter-from,
 .rc-transition-leave-to {

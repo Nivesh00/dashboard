@@ -22,5 +22,7 @@ const showBar = ref(true)
     text-align: center;
     align-content: center;
     opacity: 0.5;
+    z-index: 1000;
+
 }
 </style>

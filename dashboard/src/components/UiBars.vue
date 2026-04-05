@@ -1,8 +1,8 @@
 <script setup>
 import { ref } from 'vue';
-import LeftSidebar from '@/components/BarComponents/LeftSidebar.vue'
-import BottomCenter from '@/components/BarComponents/BottomCenter.vue';
-import RightTip from './BarComponents/RightTip.vue';
+import LeftSidebar from '@/components/UiBar/LeftSidebar.vue'
+import BottomCenter from '@/components/UiBar/BottomCenter.vue';
+import RightTip from '@/components/UiBar/RightTip.vue';
 const showBar = ref(true)
 
 </script>

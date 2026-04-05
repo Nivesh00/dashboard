@@ -51,7 +51,7 @@ function expandItem(item = null){
     grid-template-rows: 30% 30% 30% 10%;
     padding: 0;
     margin: 0;
-    z-index: 10;
+    z-index: 1000;
 }
 .ls-item{
     text-align: center;

@@ -20,7 +20,7 @@ defineProps({
             </div>
             <div v-show="expandInfo" class="lss-item lss-info">
               <div class="lss-top">Info</div>
-              <RouterLink to="/info" class="lss-item-link">› Info</RouterLink>
+              <RouterLink to="/info" class="lss-item-link">› About</RouterLink>
             </div>
         </div>
     </Transition>
@@ -36,12 +36,12 @@ defineProps({
 }
 
 .lss-slide-fade-leave-active {
-  transition: all 0.1s ease-out;
+  transition: all 0.5s ease-out;
 }
 
 .lss-slide-fade-enter-from,
 .lss-slide-fade-leave-to {
-  transform: translateY(-75vh);
+  transform: translateX(-75vh);
   opacity: 0;
 }
 /**/
